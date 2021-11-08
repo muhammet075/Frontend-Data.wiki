@@ -2,5 +2,6 @@ Op de eerste dag van de 3e week van de Tech Track moesten we spelen en oefenen m
 
 De polygon naar rechts of links verschuiven was moeilijk maar dat heb ik gefixt met de css eigenschap: `transform: translate(x%, x%);`.
 
+Bij de andere vlaggen zoals de Nederlandse, Zweedse en Azerbeidzjaanse vlag heb ik met de `rect` tag rechthoeken gemaakt en zo heb ik de vlaggen vorm gegeven. 
 
 <img src="https://i.ibb.co/hfDRRnV/Schermafbeelding-2021-11-08-om-15-13-03.png" alt="Vlaggen"/>
