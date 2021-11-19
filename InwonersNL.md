@@ -7,4 +7,9 @@ Ook in mijn script heb ik met EJS de nieuwe array gevuld met data uit de API.<br
 
 Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 in een lijst weergegeven.
 
-Met D3 heb ik een een cirkel vergelijking gemaakt. Ik heb de inwoneraantal van de afgelopen 10 jaar in een nieuwe `array` gepusht en daarmee heb ik een cirkel vergelijking gemaakt.
+Met D3 heb ik een een cirkel vergelijking gemaakt. Ik heb de inwoneraantal van de afgelopen 10 jaar in een nieuwe array gepusht en daarmee heb ik een cirkel vergelijking gemaakt. 
+
+De schalen heb ik de laagsgte inwoner aantal en de hoogste in de domein gezet.
+`d3.scaleLinear().domain([16000000, 17300000])`
+
+Vervolgens heb ik ook een chart gemaakt met D3. Net als bij de cirkel vergelijking heb ik de laatste 10 jaar gepakt, en ook heb ik de zelfde domeinen gebruikt voor de vergelijking. De chart wordt met SVG gemaakt. Op de X-as staat het jaar en bij de Y-as het aantal inwoners.
