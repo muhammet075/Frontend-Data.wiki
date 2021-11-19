@@ -13,3 +13,5 @@ De schalen heb ik de laagsgte inwoner aantal en de hoogste in de domein gezet.
 `d3.scaleLinear().domain([16000000, 17300000])`
 
 Vervolgens heb ik ook een chart gemaakt met D3. Net als bij de cirkel vergelijking heb ik de laatste 10 jaar gepakt, en ook heb ik de zelfde domeinen gebruikt voor de vergelijking. De chart wordt met SVG gemaakt. Op de X-as staat het jaar en bij de Y-as het aantal inwoners.
+
+<img src="https://i.ibb.co/XJQ2WNH/Schermafbeelding-2021-11-19-om-14-26-40.png" alt="grafiek"/>
